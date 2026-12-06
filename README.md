@@ -1,10 +1,10 @@
 <h1> 👋 Konnichiwa!</h1>
 
 
-- I am a Peruvian/Japanese mommy of two from NY. Currently in CT, officially a Bloomtech school(formerly known as Lambda school) graduate as a Full stack developer and I'm currently looking for opportunities. I love to learn and contribute in all ways possible. I 💙 animation, movies, music, drawing, painting and dancing with my kiddos ✨ 
+- I am a Peruvian/Japanese mommy of two from NY. Officially Full stack developer certified with 5+ years of software testing experience and in the middle of my associates for business information management. Currently looking for opportunities. I love to learn and contribute in all ways possible. I 💙 animation, movies, music, drawing, painting and dancing with my kiddos ✨ 
 
 
-- 📚 Currently refreshing on my Node.js and SQL
+- 📚 Currently refreshing on my Pytest and Playwright
 
 ### Languages and Tools 🛠 Conhecimentos  
 
@@ -29,8 +29,7 @@
 ![MYSQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![VS Code](http://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code)
 ![GIT](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git)
-![FIGMA](http://img.shields.io/badge/-Figma-30333c?style=flat-square&logo=figma&logoColor=ffffff)
+
 
 ### How to reach me : [![Linkedin Badge](https://img.shields.io/badge/-Stefxm-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/Stefxm/)](https://www.linkedin.com/in/Stefxm/) [![Gmail Badge](https://img.shields.io/badge/-Smairenax-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:Smairenax@gmail.com)](mailto:Smairenax@gmail.com)
 
-### My Portfolio : [![Portfolio Badge](https://img.shields.io/badge/-Smairenax-430098?style=flat-square&logo=white&link=https://stefxm.netlify.app/)](https://stefxm.netlify.app/)
